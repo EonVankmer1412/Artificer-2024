@@ -1,0 +1,29 @@
+{
+  "id": "artificer-test",
+  "title": "Artificer Test",
+  "version": "1.0.0",
+"manifest": "https://github.com/EonVankmer1412/Artificer-2024/releases/latest/download/module.json",
+"download": "https://github.com/EonVankmer1412/Artificer-2024/releases/download/1.0.0/module.zip",
+  "compatibility": {
+    "minimum": "13",
+    "verified": "13"
+  },
+  "flags": {
+    "canUpload": true
+  },
+  "packs": [
+    {
+      "name": "artificer-24",
+      "label": "Artificer 24",
+      "path": "packs/artificer-24",
+      "type": "Item",
+      "ownership": {
+        "PLAYER": "OBSERVER",
+        "ASSISTANT": "OWNER"
+      },
+      "system": "dnd5e",
+      "flags": {}
+    }
+  ],
+  "description": ""
+}
